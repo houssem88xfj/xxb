@@ -1,0 +1,12 @@
+include README.md
+include CHANGELOG.md
+include ARCHITECTURE.md
+include SECURITY.md
+include LICENSE
+include config.yaml
+include .env.example
+recursive-include src/oikentic/prompts *.md
+recursive-include tests *.py
+
+include RELEASE_VERIFICATION.md
+recursive-include scripts *.py

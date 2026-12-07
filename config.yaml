@@ -1,0 +1,36 @@
+model: qwen2.5-coder:7b
+base_url: http://localhost:11434/v1
+api_key: ollama
+temperature: 0.2
+max_steps: 15
+max_context_tokens: 8000
+command_timeout: 60
+request_timeout: 120
+workspace_root: .
+allow_commands:
+  - pytest
+  - python
+  - pip
+  - npm
+  - node
+  - ls
+  - cat
+  - rg
+  - git
+require_approval:
+  - git_commit
+  - unknown_command
+  - project_code_execution
+  - project_script_execution
+  - package_operation
+  - package_manager_command
+  - python_module_execution
+log_dir: .oikentic/logs
+allow_remote_base_url: false
+feature_flags:
+  repo_map_ast: true
+  task_templates: true
+  multi_step_plan_review: false
+  project_memory: false
+max_tool_output_chars: 20000
+pro: false
